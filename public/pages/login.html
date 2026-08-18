@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Mini Chat Room</title>
+    <link rel="stylesheet" href="../css/login.css">
+    <script src="https://www.gstatic.com/firebasejs/12.16.0/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/12.16.0/firebase-auth-compat.js"></script>
+</head>
+
+<body>
+
+    <!-- Ambient glowing shapes behind the glass card -->
+    <div class="bg-shape shape-1"></div>
+    <div class="bg-shape shape-2"></div>
+
+    <!-- Glossy Glass Container -->
+    <div class="glass-card">
+        <div class="login-header">
+            <h2>Welcome Back to Mini Chat Room 👋</h2>
+            <p>Log in to catch up and continue chatting with your friends</p>
+        </div>
+
+        <form class="login-form" onsubmit="return false;">
+            <!-- Email Address -->
+            <div class="input-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" placeholder="john@example.com">
+                <small style="color: red;"></small>
+            </div>
+
+            <!-- Password -->
+            <div class="input-group">
+                <label for="loginpassword">Password</label>
+                <input type="password" id="loginpassword" placeholder="••••••••">
+                <small style="color: red;"></small> 
+            </div>
+
+            <!-- Forgot Password Link -->
+            <div class="form-actions">
+                <a href="../pages/forgotPassord.html" class="forgot-link">Forgot password?</a>
+            </div>
+
+            <!-- Glossy Blue Submit Button -->
+            <button type="button" id="submit-btn" class="btn"  onclick="loginButton()">Log In</button>
+
+            <!-- Sign Up Redirect -->
+            <div class="login-footer">
+                Don't have an account? <a href="../pages/signup.html">Sign Up</a>
+            </div>
+        </form>
+    </div>
+
+</body>
+
+</html>
+
+<script src="../js/login.js"></script>
